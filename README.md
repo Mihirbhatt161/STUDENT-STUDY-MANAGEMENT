@@ -1,70 +1,242 @@
-# Getting Started with Create React App
+📚 Study Platform – Full Stack MERN Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A complete full-stack learning platform where students can download study materials, read subject notes, take quizzes, and track their performance — built using React, Node.js, Express, and MongoDB.
 
-## Available Scripts
+🚀 Project Overview
 
-In the project directory, you can run:
+The Study Platform is an online educational portal designed for:
 
-### `npm start`
+Multiple academic streams
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Subject-wise materials
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Admin-managed blogs and quizzes
 
-### `npm test`
+Self-evaluation dashboards
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Secure authentication
 
-### `npm run build`
+This project follows a production-scale MERN architecture with role-based access and modular structure.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+🛠 Tech Stack
+Frontend
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+React.js
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+React Router
 
-### `npm run eject`
+Axios
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+CSS (custom styling)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Backend
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Node.js
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Express.js
 
-## Learn More
+MongoDB (Atlas)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Mongoose
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+JWT Authentication
 
-### Code Splitting
+Multer (file uploads)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+✨ Features
+🔐 Authentication
 
-### Analyzing the Bundle Size
+User registration and login
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+JWT-based authentication
 
-### Making a Progressive Web App
+Role-based access (Admin / Student)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+📘 Learning Modules
 
-### Advanced Configuration
+Streams → Subjects → Articles
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Subject notes displayed as blogs
 
-### Deployment
+Downloadable study materials
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+📝 Quiz System
 
-### `npm run build` fails to minify
+Admin can create quizzes
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Subject-wise quizzes
+
+Difficulty filters
+
+Quiz results stored in DB
+
+Performance tracking
+
+👨‍💻 Admin Panel
+
+Upload articles and materials
+
+Manage quizzes
+
+View user data
+
+📊 Dashboard
+
+Quiz history
+
+Performance analytics
+
+📂 Project Structure
+
+study-platform/
+│
+├── backend/
+│   ├── config/
+│   ├── models/
+│   ├── routes/
+│   ├── uploads/
+│   ├── server.js
+│   └── package.json
+│
+├── src/
+│   ├── components/
+│   ├── context/
+│   ├── data/
+│   ├── layout/
+│   ├── pages/
+│   │   ├── quiz/
+│   │   ├── AdminArticleEditor.js
+│   │   ├── Streams.js
+│   │   ├── Subject.js
+│   │   └── Dashboard.js
+│   ├── styles/
+│   ├── App.js
+│   └── index.js
+│
+└── README.md
+
+study-platform/
+│
+├── backend/
+│   ├── config/
+│   ├── models/
+│   ├── routes/
+│   ├── uploads/
+│   ├── server.js
+│   └── package.json
+│
+├── src/
+│   ├── components/
+│   ├── context/
+│   ├── data/
+│   ├── layout/
+│   ├── pages/
+│   │   ├── quiz/
+│   │   ├── AdminArticleEditor.js
+│   │   ├── Streams.js
+│   │   ├── Subject.js
+│   │   └── Dashboard.js
+│   ├── styles/
+│   ├── App.js
+│   └── index.js
+│
+└── README.md
+🗄 Database Collections
+
+users
+
+streams
+
+subjects
+
+materials
+
+articles
+
+quizzes
+
+quizresults
+
+⚙️ Setup Instructions
+1️⃣ Clone Repository
+
+git clone <repository-url>
+cd study-platform
+
+2️⃣ Backend Setup
+cd backend
+npm install
+
+
+Create .env file inside backend folder:
+
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+PORT=5000
+
+
+Run backend:
+
+npm run dev
+
+3️⃣ Frontend Setup
+cd ..
+npm install
+npm start
+
+🌐 API Endpoints
+Authentication
+POST /api/auth/register
+POST /api/auth/login
+
+Articles
+POST /api/articles
+GET  /api/articles/:subjectId
+
+Quizzes
+POST /api/quiz
+GET  /api/quiz/:streamId/:subjectId
+GET  /api/quiz/item/:id
+
+Results
+POST /api/results
+GET  /api/results/my
+
+🧩 Future Enhancements
+
+Google OAuth login
+
+Leaderboard system
+
+Time-based quizzes
+
+Discussion forum
+
+Notes editor with rich text
+
+Mobile responsiveness improvements
+
+📌 Usage Workflow
+
+Admin logs in → uploads articles & quizzes
+
+Student signs up → selects stream
+
+Reads subject notes
+
+Attempts quizzes
+
+Tracks progress in dashboard
+
+🧑‍💻 Author
+
+Help By Mihir
+A project focused on making education accessible and structured for students.
+
+📜 License
+
+This project is open-source and free to use for educational purposes.
+
+🙌 Thank You!
+
+If you like this project, feel free to ⭐ the repository and contribute!
