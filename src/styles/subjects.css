@@ -1,0 +1,77 @@
+.subject-folder-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 22px;
+  max-width: 980px;
+  min-height: 150px;
+  margin: 12px auto 40px;
+}
+
+/* FOLDER CARD */
+.folder-card {
+  width: 200px;
+  height: 160px; 
+  margin: auto;
+  cursor: pointer;
+  transition: .22s ease;
+}
+
+.folder-card:hover {
+  transform: translateY(-5px);
+}
+
+/* TAB */
+.folder-tab {
+  width: 56%;
+  height: 18px;
+  border-radius: 16px 16px 0 0;
+  background: linear-gradient(135deg, #4f7cff, #5a4bff);
+  margin-left: 10px;
+}
+
+/* BODY */
+.folder-body {
+  background: linear-gradient(135deg, #5b7bff, #6050ff);
+  border-radius: 18px;
+  padding: 12px 14px;
+  color: white;
+  box-shadow: 0 10px 22px rgba(0,0,0,.15);
+  border: 1px solid rgba(255,255,255,.18);
+}
+
+/* TITLE ROW */
+.folder-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.folder-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.folder-settings {
+  opacity: .75;
+}
+
+/* SUBTEXT */
+.folder-subtext {
+  margin-top: 4px;
+  opacity: .85;
+  font-size: 12px;
+}
+
+/* FOOTER */
+.folder-footer {
+  margin-top: 12px;
+  font-size: 12px;
+  opacity: .95;
+}
+
+.folder-count {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
